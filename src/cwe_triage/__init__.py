@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from cwe-triage!")
+"""Predict the root-cause weakness (CWE) of a CVE from its description."""
