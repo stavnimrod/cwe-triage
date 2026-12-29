@@ -1,16 +1,13 @@
 [project]
 name = "cwe-triage"
 version = "0.1.0"
-description = "Add your description here"
+description = "Predict the root-cause weakness (CWE) of a vulnerability from its CVE description, with calibrated confidence"
 readme = "README.md"
 authors = [
     { name = "Stav Nimrod", email = "79993655+stavnimrod@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = []
-
-[project.scripts]
-cwe-triage = "cwe_triage:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]
