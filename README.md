@@ -31,6 +31,8 @@ uv run python -m cwe_triage.data.catalog
 uv run python -m cwe_triage.data.parse
 ```
 
+NVD updates these files regularly, so a later download will differ slightly from the one used here (29 December 2026).
+
 See the [data exploration](notebooks/01_eda.ipynb) and the [data and label decisions](docs/decisions/0002-data-and-labels.md).
 
 ## Development

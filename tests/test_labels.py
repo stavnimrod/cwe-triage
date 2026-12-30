@@ -37,6 +37,10 @@ def test_nvd_wins_over_cisa_and_cna():
     assert choose((CNA, "CWE-94"), (CISA, "CWE-89"), (NVD, "CWE-79")) == "CWE-79"
 
 
+def test_cisa_wins_over_cna():
+    assert choose((CNA, "CWE-94"), (CISA, "CWE-89")) == "CWE-89"
+
+
 def test_next_source_is_used_when_nvd_gives_a_placeholder():
     assert choose((NVD, "NVD-CWE-noinfo"), (CNA, "CWE-89")) == "CWE-89"
 
